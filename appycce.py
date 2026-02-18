@@ -15,8 +15,7 @@ if st.button("Greet"):
     st.bar_chart(df)
 
     st.sidebar.title("Navigation")
-   st.sidebar.image(
-    "https://media.newindianexpress.com/newindianexpress%2F2025-09-22%2F96hvdrru%2F1000226282.avif?rect=7%2C0%2C633%2C356&w=480&auto=format%2Ccompress&fit=max",
+    st.sidebar.image("shinchan.jpg",
     caption="Shinchan"
 )
     st.sidebar.video("https://www.youtube.com/watch?v=udgrClXV26Y")
